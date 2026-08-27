@@ -1,0 +1,3 @@
+/home/imx6/Downloads/qt_osd_demo/build/CMakeFiles/qt_osd_demo.dir
+/home/imx6/Downloads/qt_osd_demo/build/CMakeFiles/edit_cache.dir
+/home/imx6/Downloads/qt_osd_demo/build/CMakeFiles/rebuild_cache.dir
